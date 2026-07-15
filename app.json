@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "STLViewer",
+    "slug": "STLViewer",
+    "version": "1.2.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.stlviewer"
+    },
+    "android": {
+      "package": "com.stlviewer",
+      "adaptiveIcon": {
+        "backgroundColor": "#26262b"
+      }
+    },
+    "plugins": [],
+    "extra": {
+      "eas": {
+        "projectId": "33e2a6c1-37c9-4269-8666-b1a3b06c4d56"
+      }
+    },
+    "owner": "ntchuongs-team"
+  }
+}
